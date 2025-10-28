@@ -1,0 +1,1 @@
+package com.senai.jonatas.funcionarios.dto; public record DepartamentoRequest(String nome,String sigla,Boolean ativo){}

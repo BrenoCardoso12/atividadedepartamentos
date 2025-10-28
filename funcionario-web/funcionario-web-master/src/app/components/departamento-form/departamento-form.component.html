@@ -1,0 +1,20 @@
+
+<div class="form">
+  <div class="field">
+    <label>Nome*</label>
+    <input pInputText [(ngModel)]="modelo.nome" placeholder="Ex.: Financeiro">
+  </div>
+  <div class="field">
+    <label>Sigla*</label>
+    <input pInputText [(ngModel)]="modelo.sigla" placeholder="Ex.: FIN">
+  </div>
+  <div class="field">
+    <p-checkbox [(ngModel)]="modelo.ativo" binary="true" inputId="ativo"></p-checkbox>
+    <label for="ativo" style="margin-left: .5rem">Ativo</label>
+  </div>
+  <div class="actions">
+    <button pButton label="Salvar" (click)="salvar()" [disabled]="carregando"></button>
+    <a routerLink="/departamentos"><button pButton class="p-button-text" label="Voltar"></button></a>
+  </div>
+</div>
+<p-toast></p-toast>

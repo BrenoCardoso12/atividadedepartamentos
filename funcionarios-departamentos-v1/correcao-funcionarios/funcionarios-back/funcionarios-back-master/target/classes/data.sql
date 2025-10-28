@@ -1,0 +1,1 @@
+INSERT INTO departamentos (nome, sigla, ativo) VALUES ('TI','TI',TRUE);
